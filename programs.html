@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Programs - NayePankh Foundation</title>
+    <meta name="description" content="Explore child education, women empowerment, and green earth sustainability programs at NayePankh Foundation. Filter and read details.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">NP</div>
+                Naye<span>Pankh</span>
+            </a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle Navigation Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="programs.html" class="active">Programs</a></li>
+                <li><a href="donate.html">Get Involved</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="donate.html" class="nav-cta">Donate Now</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Page Header Hero -->
+    <section class="hero" style="min-height: 50vh; padding-top: 8rem; padding-bottom: 3rem;">
+        <div class="container hero-grid" style="grid-template-columns: 1fr; text-align: center;">
+            <div class="hero-content">
+                <span class="section-badge">Empowerment In Action</span>
+                <h1 class="hero-title" style="font-size: 3.2rem;">Our Pillars of <span>Development</span></h1>
+                <p class="hero-desc" style="max-width: 800px; margin: 0 auto;">Through strategic programs, we deliver sustainable tools to empower children, uplift women, and conserve community ecology.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detailed Programs and Dynamic Filter Gallery -->
+    <section class="program-gallery" style="background-color: var(--light-accent); padding: 5rem 2rem;">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-badge">Impact Gallery</span>
+                <h2 class="section-title">Initiatives at a Glance</h2>
+                <p class="section-desc">Click tabs to filter our ground operations by department.</p>
+            </div>
+
+            <!-- Interactive Filter Tabs -->
+            <div class="filter-tabs reveal">
+                <button class="filter-btn active" data-filter="all">Show All</button>
+                <button class="filter-btn" data-filter="education">Education</button>
+                <button class="filter-btn" data-filter="empowerment">Women Empowerment</button>
+                <button class="filter-btn" data-filter="environment">Ecology</button>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div class="gallery-grid">
+                <!-- Gallery 1: Education -->
+                <div class="gallery-item reveal" data-category="education">
+                    <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?q=80&w=500&auto=format&fit=crop" alt="Rural Smart Classroom Setup">
+                    <div class="gallery-overlay">
+                        <h4>Smart Classroom Initiative</h4>
+                        <p>Setting up digital boards & tablets in rural classrooms.</p>
+                    </div>
+                </div>
+                <!-- Gallery 2: Empowerment -->
+                <div class="gallery-item reveal" data-category="empowerment">
+                    <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=500&auto=format&fit=crop" alt="Sewing and Tailoring Center">
+                    <div class="gallery-overlay">
+                        <h4>Swavalamban Sewing Center</h4>
+                        <p>Skills training enabling women to sell handicrafts.</p>
+                    </div>
+                </div>
+                <!-- Gallery 3: Environment -->
+                <div class="gallery-item reveal" data-category="environment">
+                    <img src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?q=80&w=500&auto=format&fit=crop" alt="Community Plantation Drive">
+                    <div class="gallery-overlay">
+                        <h4>Ecology Plantation Drive</h4>
+                        <p>Planting 5,000+ local saplings in arid clusters.</p>
+                    </div>
+                </div>
+                <!-- Gallery 4: Education -->
+                <div class="gallery-item reveal" data-category="education">
+                    <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?q=80&w=500&auto=format&fit=crop" alt="Distribution of primary books">
+                    <div class="gallery-overlay">
+                        <h4>Pankh Study Kits Distribution</h4>
+                        <p>Providing basic learning tools to needy kids.</p>
+                    </div>
+                </div>
+                <!-- Gallery 5: Empowerment -->
+                <div class="gallery-item reveal" data-category="empowerment">
+                    <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?q=80&w=500&auto=format&fit=crop" alt="Digital literacy and PC classes">
+                    <div class="gallery-overlay">
+                        <h4>Digital Literacy Centers</h4>
+                        <p>IT skills training for higher secondary girls.</p>
+                    </div>
+                </div>
+                <!-- Gallery 6: Environment -->
+                <div class="gallery-item reveal" data-category="environment">
+                    <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?q=80&w=500&auto=format&fit=crop" alt="Cleanliness and Waste Management">
+                    <div class="gallery-overlay">
+                        <h4>Clean & Safe Surroundings</h4>
+                        <p>Promoting rural sanitization and waste segregation.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detailed Descriptions Section -->
+    <section class="programs-details">
+        <div class="container" style="max-width: 900px;">
+            <div class="section-header reveal">
+                <span class="section-badge">How We Work</span>
+                <h2 class="section-title">Deep Dive Into Our Pillars</h2>
+            </div>
+            
+            <div class="program-detail-block reveal" style="margin-bottom: 4rem;">
+                <h3 style="font-size: 1.8rem; color: var(--primary); margin-bottom: 1rem;">1. Pankh Education Wing</h3>
+                <p style="margin-bottom: 1rem; color: var(--text-dark);">Education is the ultimate equalizer. We set up learning clusters within poor slum communities and remote villages. We recruit and compensate local qualified tutors, build digital desks equipped with smart tablets, and supply annual school kits containing textbook sets, stationary, and uniforms.</p>
+                <strong style="color: var(--dark);">Current Beneficiaries: 15,000+ children across 3 states.</strong>
+            </div>
+
+            <div class="program-detail-block reveal" style="margin-bottom: 4rem;">
+                <h3 style="font-size: 1.8rem; color: var(--secondary); margin-bottom: 1rem;">2. Naye Swavalamban Wing</h3>
+                <p style="margin-bottom: 1rem; color: var(--text-dark);">Uplifting women changes families. Through local training units, we organize courses in sewing, stitching, basic computational skills, and banking workflows. Upon graduation, we aid candidates in securing micro-finance or sewing machine grants, allowing them to form self-help groups (SHGs).</p>
+                <strong style="color: var(--dark);">Current Beneficiaries: 2,500+ women financially independent.</strong>
+            </div>
+
+            <div class="program-detail-block reveal">
+                <h3 style="font-size: 1.8rem; color: var(--dark-light); margin-bottom: 1rem;">3. Green Earth Wing</h3>
+                <p style="margin-bottom: 1rem; color: var(--text-dark);">We support clean living spaces. We construct rooftop rainwater harvesting structures on village schools, run solid-waste management awareness rallies, and partner with local forest departments to perform tree plantation drives that keep surrounding areas green and clean.</p>
+                <strong style="color: var(--dark);">Impact: 12,000+ trees planted, 4 major water structures built.</strong>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <a href="index.html" class="logo" style="color: white; margin-bottom: 1.5rem;">
+                    <div class="logo-icon">NP</div>
+                    Naye<span>Pankh</span>
+                </a>
+                <p>Giving wings of hope and building sustainable paths for underprivileged segments of society.</p>
+                <div class="footer-socials">
+                    <a href="#" class="social-icon" aria-label="Facebook">Fb</a>
+                    <a href="#" class="social-icon" aria-label="Twitter">Tw</a>
+                    <a href="#" class="social-icon" aria-label="LinkedIn">Ln</a>
+                    <a href="#" class="social-icon" aria-label="Instagram">Ig</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="programs.html">Programs</a></li>
+                    <li><a href="donate.html">Get Involved</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Programs</h3>
+                <ul class="footer-links">
+                    <li><a href="programs.html">Child Education</a></li>
+                    <li><a href="programs.html">Women Skill Centers</a></li>
+                    <li><a href="programs.html">Ecology & Plantations</a></li>
+                    <li><a href="programs.html">Health Camps</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Stay Updated</h3>
+                <p>Subscribe to our monthly newsletter for stories of progress from the field.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your Email Address" required aria-label="Email Address for newsletter">
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 NayePankh Foundation. All Rights Reserved. Built for positive social impact.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

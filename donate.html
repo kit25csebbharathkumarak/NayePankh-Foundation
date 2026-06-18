@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get Involved & Donate - NayePankh Foundation</title>
+    <meta name="description" content="Contribute to child education and women empowerment. Use our interactive donation calculator and sign up to volunteer with NayePankh Foundation.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">NP</div>
+                Naye<span>Pankh</span>
+            </a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle Navigation Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="programs.html">Programs</a></li>
+                <li><a href="donate.html" class="active">Get Involved</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="donate.html" class="nav-cta">Donate Now</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Page Header Hero -->
+    <section class="hero" style="min-height: 50vh; padding-top: 8rem; padding-bottom: 3rem;">
+        <div class="container hero-grid" style="grid-template-columns: 1fr; text-align: center;">
+            <div class="hero-content">
+                <span class="section-badge">Support Our Mission</span>
+                <h1 class="hero-title" style="font-size: 3.2rem;">Make an <span>Immediate</span> Impact</h1>
+                <p class="hero-desc" style="max-width: 800px; margin: 0 auto;">Whether through direct financial donations or contributing your valuable volunteer hours, you possess the power to shape a destiny.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Donation & Volunteer Section -->
+    <section class="action-grid-section" style="background-color: var(--light-accent); padding: 5rem 2rem;">
+        <div class="container donate-grid">
+            
+            <!-- Donation Calculator & Form -->
+            <div class="calculator-card reveal">
+                <h2 class="calc-title">Interactive Impact Calculator</h2>
+                <p style="margin-bottom: 2rem; color: var(--text-muted);">Adjust the presets or slider to witness how your contribution creates direct change on the ground.</p>
+                
+                <!-- Donation Preset buttons -->
+                <div class="donation-presets">
+                    <button class="preset-btn" data-amount="500">₹500</button>
+                    <button class="preset-btn active" data-amount="1500">₹1500</button>
+                    <button class="preset-btn" data-amount="3000">₹3000</button>
+                    <button class="preset-btn" data-amount="5000">₹5000</button>
+                </div>
+
+                <!-- Range Slider -->
+                <div class="custom-amount-wrapper">
+                    <input type="range" min="500" max="10000" step="500" value="1500" class="range-slider" id="amountSlider">
+                    
+                    <!-- Text box Amount -->
+                    <div class="custom-input-group">
+                        <span>₹</span>
+                        <input type="number" class="custom-amount-input" id="customAmount" value="1500" min="500" max="100000" aria-label="Donation Amount">
+                    </div>
+                </div>
+
+                <!-- Impact Visual Display Box -->
+                <div class="impact-display">
+                    <div class="impact-icon" id="impactIcon">📚</div>
+                    <div class="impact-text">
+                        <h4 id="impactTitle">Primary Education</h4>
+                        <p id="impactDesc">Covers supplementary tutoring class fees and digital learning access for 2 students for 3 months.</p>
+                    </div>
+                </div>
+
+                <!-- Final Submission Details -->
+                <form id="donationForm">
+                    <input type="hidden" id="selectedAmountField" value="1500">
+                    <div class="form-group">
+                        <label class="form-label" for="donorName">Full Name</label>
+                        <input type="text" class="form-control" id="donorName" required placeholder="John Doe">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="donorEmail">Email Address</label>
+                        <input type="email" class="form-control" id="donorEmail" required placeholder="john@example.com">
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Proceed to Donate</button>
+                </form>
+            </div>
+
+            <!-- Volunteer Signup Form -->
+            <div class="calculator-card reveal" style="border-top: 4px solid var(--secondary);">
+                <h2 class="calc-title">Become a Volunteer</h2>
+                <p style="margin-bottom: 2rem; color: var(--text-muted);">Share your skills and hours. Assist us with teaching children, coordinating drives, or administrative works.</p>
+                
+                <form id="volunteerForm">
+                    <div class="form-group">
+                        <label class="form-label" for="volName">Full Name</label>
+                        <input type="text" class="form-control" id="volName" required placeholder="Jane Doe">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="volEmail">Email Address</label>
+                        <input type="email" class="form-control" id="volEmail" required placeholder="jane@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="volInterest">Area of Interest</label>
+                        <select class="form-control" id="volInterest" required>
+                            <option value="">Select Category</option>
+                            <option value="education">Teaching / Mentoring</option>
+                            <option value="empowerment">Skill Training Workshops</option>
+                            <option value="drives">Field & Plantation Campaigns</option>
+                            <option value="admin">Tech & Social Media Support</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="volMessage">Why do you want to join us?</label>
+                        <textarea class="form-control" id="volMessage" rows="4" required placeholder="Tell us briefly about your motivation..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-secondary" style="width: 100%; border-color: var(--secondary); color: var(--secondary-hover); margin-top: 1rem;">Submit Application</button>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <a href="index.html" class="logo" style="color: white; margin-bottom: 1.5rem;">
+                    <div class="logo-icon">NP</div>
+                    Naye<span>Pankh</span>
+                </a>
+                <p>Giving wings of hope and building sustainable paths for underprivileged segments of society.</p>
+                <div class="footer-socials">
+                    <a href="#" class="social-icon" aria-label="Facebook">Fb</a>
+                    <a href="#" class="social-icon" aria-label="Twitter">Tw</a>
+                    <a href="#" class="social-icon" aria-label="LinkedIn">Ln</a>
+                    <a href="#" class="social-icon" aria-label="Instagram">Ig</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="programs.html">Programs</a></li>
+                    <li><a href="donate.html">Get Involved</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Programs</h3>
+                <ul class="footer-links">
+                    <li><a href="programs.html">Child Education</a></li>
+                    <li><a href="programs.html">Women Skill Centers</a></li>
+                    <li><a href="programs.html">Ecology & Plantations</a></li>
+                    <li><a href="programs.html">Health Camps</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Stay Updated</h3>
+                <p>Subscribe to our monthly newsletter for stories of progress from the field.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your Email Address" required aria-label="Email Address for newsletter">
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 NayePankh Foundation. All Rights Reserved. Built for positive social impact.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

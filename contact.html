@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - NayePankh Foundation</title>
+    <meta name="description" content="Get in touch with NayePankh Foundation. Find our office locations, contact numbers, email addresses, and read frequently asked questions.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">NP</div>
+                Naye<span>Pankh</span>
+            </a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle Navigation Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="programs.html">Programs</a></li>
+                <li><a href="donate.html">Get Involved</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+                <li><a href="donate.html" class="nav-cta">Donate Now</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Page Header Hero -->
+    <section class="hero" style="min-height: 50vh; padding-top: 8rem; padding-bottom: 3rem;">
+        <div class="container hero-grid" style="grid-template-columns: 1fr; text-align: center;">
+            <div class="hero-content">
+                <span class="section-badge">Reach Out To Us</span>
+                <h1 class="hero-title" style="font-size: 3.2rem;">We Love To <span>Hear</span> From You</h1>
+                <p class="hero-desc" style="max-width: 800px; margin: 0 auto;">Have questions about our initiatives, volunteer applications, or donation programs? Contact our team directly.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact details and form -->
+    <section class="contact-section" style="background-color: var(--light-accent); padding: 5rem 2rem;">
+        <div class="container contact-grid">
+            
+            <!-- Contact Info and map placeholder -->
+            <div class="contact-info-card reveal">
+                <h2 class="section-title" style="font-size: 2rem; margin-bottom: 2rem;">Contact Information</h2>
+                
+                <div class="info-item">
+                    <div class="info-icon">📍</div>
+                    <div class="info-text">
+                        <h4>Registered Office</h4>
+                        <p>12/A, Golden Enclave, Sector 15, Vasundhara, Ghaziabad, UP, India</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon">📞</div>
+                    <div class="info-text">
+                        <h4>Call/WhatsApp Support</h4>
+                        <p>+91 98765 43210 (Mon-Sat, 9 AM - 6 PM)</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon">✉️</div>
+                    <div class="info-text">
+                        <h4>Email Helpdesk</h4>
+                        <p>info@nayepankhfoundation.org</p>
+                    </div>
+                </div>
+
+                <!-- Google Maps Embed placeholder with beautiful layout styling -->
+                <div style="width: 100%; height: 250px; background-color: var(--light-accent); border-radius: 12px; margin-top: 2rem; overflow: hidden; display: flex; align-items: center; justify-content: center; border: 1px dashed var(--primary);">
+                    <div style="text-align: center; padding: 2rem;">
+                        <span style="font-size: 2.5rem; display: block; margin-bottom: 0.5rem;">🗺️</span>
+                        <h4 style="color: var(--dark); margin-bottom: 0.25rem;">Interactive Map</h4>
+                        <p style="color: var(--text-muted); font-size: 0.9rem;">Ghaziabad, Uttar Pradesh, India</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="contact-info-card reveal">
+                <h2 class="section-title" style="font-size: 2rem; margin-bottom: 2rem;">Send Us a Message</h2>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label class="form-label" for="contactName">Full Name</label>
+                        <input type="text" class="form-control" id="contactName" required placeholder="John Doe">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="contactEmail">Email Address</label>
+                        <input type="email" class="form-control" id="contactEmail" required placeholder="john@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="contactSubject">Subject</label>
+                        <input type="text" class="form-control" id="contactSubject" required placeholder="Donation query, Volunteering interest, etc.">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="contactMsg">Message / Inquiry</label>
+                        <textarea class="form-control" id="contactMsg" rows="5" required placeholder="Write your message here..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Send Message</button>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FAQ Accordion Section -->
+    <section class="faq-section">
+        <div class="container" style="max-width: 800px;">
+            <div class="section-header reveal">
+                <span class="section-badge">FAQs</span>
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <p class="section-desc">Find quick answers regarding donations, taxation, volunteering, and impact audits.</p>
+            </div>
+
+            <div class="faq-accordion reveal">
+                <!-- FAQ 1 -->
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        Are donations to NayePankh tax-exempt?
+                        <span class="accordion-icon">▼</span>
+                    </button>
+                    <div class="accordion-content">
+                        <p>Yes, all financial donations to NayePankh Foundation are fully tax-exempt under Section 80G of the Income Tax Act in India. You will receive the tax receipt directly on your registered email address within 7 working days.</p>
+                    </div>
+                </div>
+                <!-- FAQ 2 -->
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        How does NayePankh ensure transparency?
+                        <span class="accordion-icon">▼</span>
+                    </button>
+                    <div class="accordion-content">
+                        <p>We believe in absolute transparency. We publish our audited financial balance sheets and project progress reports on our website annually. Furthermore, donors receive periodic email newsletters outlining exactly where and how their funds are spent.</p>
+                    </div>
+                </div>
+                <!-- FAQ 3 -->
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        Can I volunteer remotely?
+                        <span class="accordion-icon">▼</span>
+                    </button>
+                    <div class="accordion-content">
+                        <p>Absolutely! We have virtual volunteer positions in content writing, social media management, graphic designing, and online tutoring. Go to our 'Get Involved' page to apply, and our volunteer coordinator will guide you.</p>
+                    </div>
+                </div>
+                <!-- FAQ 4 -->
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        How do I visit the learning centers?
+                        <span class="accordion-icon">▼</span>
+                    </button>
+                    <div class="accordion-content">
+                        <p>We welcome donors, sponsors, and well-wishers to visit our learning centers. Please email us at info@nayepankhfoundation.org with your planned dates so we can arrange an guided site-visit with our field organizers.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <a href="index.html" class="logo" style="color: white; margin-bottom: 1.5rem;">
+                    <div class="logo-icon">NP</div>
+                    Naye<span>Pankh</span>
+                </a>
+                <p>Giving wings of hope and building sustainable paths for underprivileged segments of society.</p>
+                <div class="footer-socials">
+                    <a href="#" class="social-icon" aria-label="Facebook">Fb</a>
+                    <a href="#" class="social-icon" aria-label="Twitter">Tw</a>
+                    <a href="#" class="social-icon" aria-label="LinkedIn">Ln</a>
+                    <a href="#" class="social-icon" aria-label="Instagram">Ig</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="programs.html">Programs</a></li>
+                    <li><a href="donate.html">Get Involved</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Programs</h3>
+                <ul class="footer-links">
+                    <li><a href="programs.html">Child Education</a></li>
+                    <li><a href="programs.html">Women Skill Centers</a></li>
+                    <li><a href="programs.html">Ecology & Plantations</a></li>
+                    <li><a href="programs.html">Health Camps</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Stay Updated</h3>
+                <p>Subscribe to our monthly newsletter for stories of progress from the field.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your Email Address" required aria-label="Email Address for newsletter">
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 NayePankh Foundation. All Rights Reserved. Built for positive social impact.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
